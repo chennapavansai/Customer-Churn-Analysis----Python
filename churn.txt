@@ -1,0 +1,55 @@
+
+Outcome
+
+1. 41% of senior citizens are churning out How to retain senior citizens? Provide senior-friendly plans with lower prices 
+
+Offer dedicated customer support Give loyalty discounts and long-term benefits
+
+---
+
+2. Customers with shorter tenure (Month-to-Month) are churning more compared to customers who have taken longer-duration tenures.
+
+
+Recommendation:
+
+Try to sell longer-duration tenures by offering discounts and benefits.
+
+---
+
+3. Service-wise churn analysis:
+
+Customers who have phone service are churning more compared to those who don’t.
+
+Customers who have fiber optic internet service are churning more.
+
+Customers who do not have the following services are churning more:
+
+Online security
+
+Online backup
+
+Device protection
+
+Tech support
+
+Streaming TV
+
+Streaming movies
+
+Recommendation:
+
+Bundle these value-added services to reduce churn.
+
+
+---
+
+4. Payment method impact on churn:
+
+
+Customers who have chosen automatic payment methods (bank transfer or credit card) are churning very less.
+
+Customers using electronic check and mailed check are churning more.
+
+Recommendation:
+
+Encourage customers to switch to automatic payment methods.
